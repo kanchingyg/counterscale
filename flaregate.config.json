@@ -1,0 +1,6 @@
+{
+  "lint": "none",
+  "testRunner": "vitest",
+  "wranglerConfigs": ["packages/server/wrangler.json"],
+  "security": "warn"
+}

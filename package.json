@@ -3,12 +3,22 @@
     "scripts": {
         "build": "turbo run build",
         "dev": "turbo run dev",
-        "lint": "turbo run lint"
+        "lint": "turbo run lint",
+        "flaregate": "bunx -y github:kanchingyg/flaregate#e7fc5df",
+        "check": "bun run -s flaregate -- check",
+        "ship": "bun run -s flaregate -- ship",
+        "verify": "bun run -s flaregate -- verify",
+        "typecheck": "tsc --noEmit"
     },
     "devDependencies": {
+        "@biomejs/biome": "2.6.10",
+        "@cloudflare/vitest-plugin": "^1.11.3",
         "eslint-config-prettier": "^9.1.0",
         "prettier": "^3.3.2",
-        "turbo": "latest"
+        "turbo": "latest",
+        "typescript": "^5.7.2",
+        "vitest": "5",
+        "wrangler": "^4.23.0"
     },
     "optionalDependencies": {
         "@rollup/rollup-linux-x64-gnu": "4.9.5"
